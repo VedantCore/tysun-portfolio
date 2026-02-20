@@ -2,7 +2,17 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import TextReveal from "./TextReveal";
-import { SiAdobepremierepro, SiDavinciresolve, SiAdobeaftereffects } from "react-icons/si";
+import { 
+  SiAdobepremierepro, 
+  SiDavinciresolve, 
+  SiAdobeaftereffects,
+  SiAdobephotoshop,
+  SiAdobeillustrator,
+  SiAdobecreativecloud,
+  SiBlender,
+  SiSony,
+  SiAdobe
+} from "react-icons/si";
 
 const containerVariants = {
   hidden: { opacity: 0 },
@@ -89,34 +99,35 @@ export default function Hero() {
              variants={itemVariants}
              className="text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-blue-500 inline-block mb-2"
           >
-             Charuvind Mamodiya
+             Narendra Waghmare
           </motion.span>
           
           <motion.div 
             variants={itemVariants}
             className="text-lg md:text-xl font-medium text-neutral-500 dark:text-neutral-400 mb-6 flex items-center gap-3 tracking-normal"
           >
-            <span>22</span>
+            <span>20</span>
             <span className="w-1.5 h-1.5 rounded-full bg-neutral-400 dark:bg-neutral-600" />
-            <span>Rajasthan, IN</span>
+            <span>Mumbai, India.</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-neutral-400 dark:bg-neutral-600" />
+            <span>5+ Years Exp.</span>
           </motion.div>
 
-          <div className="mb-2">
-            <TextReveal text="Professional Video Editor" className="inline-block" delay={0.2} />
-          </div>
           <TextReveal 
-            text="Transforming visions into cinematic reality." 
+            text="VFX Artist | Video Editor | Filmmaker" 
             className="text-neutral-400 text-4xl md:text-6xl mt-2 leading-[1.1]" 
             delay={0.4} 
-          />
+          /> 
         </h1>
 
         <motion.p 
           variants={itemVariants}
           className="text-lg text-neutral-600 dark:text-neutral-400 max-w-lg leading-relaxed mb-8"
         >
-          With over 5 years of experience, I craft engaging video content for top-tier brands in fashion, gaming, and hospitality. 
-          From the initial cut to the final color grade in DaVinci Resolve and Premiere Pro, I deliver a seamless and high-quality post-production experience.
+          Creative and passionate VFX Artist and Video Editor with 5 years of professional experience. 
+          Skilled in visual effects, cinematography, compositing, basic 2D/3D workflows, and GFX. 
+          Strong leadership experience with a focus on maintaining smooth team collaboration, 
+          organized workflow, and delivering high-quality, cinematic results.
         </motion.p>
         
         {/* Software Chips - Glassmorphism */}
@@ -124,17 +135,41 @@ export default function Hero() {
             variants={itemVariants}
             className="flex flex-wrap gap-4"
         >
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-red-500/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiAdobe className="w-5 h-5 text-[#FF0000]" />
+                <span>Adobe</span>
+            </div>
             <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-purple-500/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiAdobeaftereffects className="w-5 h-5 text-[#9999FF]" />
+                <span>After Effects</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#9999FF]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
                 <SiAdobepremierepro className="w-5 h-5 text-[#9999FF]" />
                 <span>Premiere Pro</span>
             </div>
-            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-blue-500/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
-                <SiDavinciresolve className="w-5 h-5 text-blue-500" />
-                <span>DaVinci Resolve</span>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#31A8FF]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiAdobephotoshop className="w-5 h-5 text-[#31A8FF]" />
+                <span>Photoshop</span>
             </div>
-            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#D291FF]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
-                <SiAdobeaftereffects className="w-5 h-5 text-[#D291FF]" />
-                <span>After Effects</span>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#FF9A00]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiAdobeillustrator className="w-5 h-5 text-[#FF9A00]" />
+                <span>Illustrator</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#CC0000]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiAdobecreativecloud className="w-5 h-5 text-[#CC0000]" />
+                <span>Animate</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-[#F5792A]/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiBlender className="w-5 h-5 text-[#F5792A]" />
+                <span>Blender</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-black/50 dark:hover:border-white/50 transition-all hover:bg-white/80 dark:hover:bg-white/5">
+                <SiSony className="w-5 h-5 text-black dark:text-white" />
+                <span>Vegas Pro</span>
+            </div>
+            <div className="flex items-center gap-2 px-4 py-2 bg-white/50 dark:bg-black/20 backdrop-blur-md rounded-full text-sm font-medium text-neutral-700 dark:text-neutral-300 border border-black/5 dark:border-white/10 hover:border-blue-500/50 transition-all hover:bg-white/80 dark:hover:bg-white/5"> 
+                <SiDavinciresolve className="w-5 h-5 text-blue-500" />
+                <span>DaVinci Resolve</span> 
             </div>
         </motion.div>
       </motion.div>

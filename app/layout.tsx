@@ -19,10 +19,10 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Chaurvind Mamodiya - Professional Video Editor Portfolio",
-  description: "A professional video editor showcasing a diverse portfolio of cinematic projects, motion graphics, and creative content.",
-  keywords: ["portfolio", "video editor", "cinematography", "motion graphics", "creative content"],
-  authors: [{ name: "Chaurvind Mamodiya" }],
+  title: "Narendra Waghmare - VFX Artist | Video Editor | Filmmaker",
+  description: "Portfolio of Narendra Waghmare: a VFX Artist, Video Editor, and Filmmaker with expertise in After Effects, Blender, and Nuke.",
+  keywords: ["Narendra Waghmare", "VFX Artist", "Video Editor", "Filmmaker", "Portfolio", "After Effects", "Blender"],
+  authors: [{ name: "Narendra Waghmare" }],
 };
 
 export default function RootLayout({

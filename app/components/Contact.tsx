@@ -1,6 +1,6 @@
 "use client";
 import FadeIn from "./FadeIn";
-import { SiInstagram, SiX, SiLinkedin, SiMinutemailer } from "react-icons/si";
+import { SiInstagram, SiLinkedin, SiMinutemailer, SiArtstation, SiWhatsapp, SiBehance, SiX } from "react-icons/si";
 import { IconType } from "react-icons";
 
 interface Social {
@@ -15,33 +15,41 @@ interface Social {
 const socials: Social[] = [
   {
     name: "Email",
-    value: "max46878@gmail.com", // Replace with actual email
+    value: "tysunvfx@gmail.com",
     icon: SiMinutemailer,
-    link: "mailto:max46878@gmail.com",
+    link: "mailto:tysunvfx@gmail.com",
     color: "group-hover:text-red-500",
     bg: "group-hover:bg-red-500/10",
   },
   {
-    name: "Instagram",
-    value: "@maddyfps17", // Replace with actual handle
-    icon: SiInstagram,
-    link: "https://www.instagram.com/maddyfps17/",
-    color: "group-hover:text-pink-500",
-    bg: "group-hover:bg-pink-500/10",
+    name: "Behance",
+    value: "tysunvfx",
+    icon: SiBehance,
+    link: "https://www.behance.net/tysunvfx",
+    color: "group-hover:text-blue-500",
+    bg: "group-hover:bg-blue-500/10",
   },
   {
-    name: "X (Twitter)",
-    value: "@maddyfps17", // Replace with actual handle
-    icon: SiX,
-    link: "https://x.com",
-    color: "group-hover:text-black dark:group-hover:text-white",
-    bg: "group-hover:bg-black/5 dark:group-hover:bg-white/10",
+    name: "Instagram",
+    value: "@tysunvfx",
+    icon: SiInstagram,
+    link: "https://www.instagram.com/tysunvfx/",
+    color: "group-hover:text-green-500",
+    bg: "group-hover:bg-green-500/10",
   },
   {
     name: "LinkedIn",
-    value: "in/ChaurvindMamodiya", // Replace with actual handle
+    value: "Narendra Waghmare",
     icon: SiLinkedin,
-    link: "https://linkedin.com",
+    link: "https://linkedin.com", // Keeping generic if specific URL isn't in CV
+    color: "group-hover:text-blue-600",
+    bg: "group-hover:bg-blue-600/10",
+  },
+    {
+    name: "X (formerly Twitter)",
+    value: "@tysunvfx",
+    icon: SiX,
+    link: "https://x.com/Tysunvfx",
     color: "group-hover:text-blue-600",
     bg: "group-hover:bg-blue-600/10",
   },

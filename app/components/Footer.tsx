@@ -19,17 +19,17 @@ export default function Footer() {
         >
           {/* Main Text with masking and gradient */}
           <h1 
-            className="text-[18vw] md:text-[15vw] leading-none font-bold text-transparent bg-clip-text bg-gradient-to-b from-[#4A8FE7] to-white/5 opacity-30 blur-sm"
+            className="text-[12vw] md:text-[10vw] leading-none font-bold text-transparent bg-clip-text bg-gradient-to-b from-[#4A8FE7] to-white/5 opacity-30 blur-sm"
           >
-            MADDY
+            NARENDRA
           </h1>
           
           {/* Overlay text for sharpness */}
           <h1 
-             className="absolute inset-0 flex justify-center items-center text-[18vw] md:text-[15vw] leading-none font-bold text-transparent bg-clip-text bg-gradient-to-t from-white/10 to-transparent mix-blend-overlay"
+             className="absolute inset-0 flex justify-center items-center text-[12vw] md:text-[10vw] leading-none font-bold text-transparent bg-clip-text bg-gradient-to-t from-white/10 to-transparent mix-blend-overlay"
              aria-hidden="true"
           >
-            MADDY
+            NARENDRA
           </h1>
         </motion.div>
 

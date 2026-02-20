@@ -39,7 +39,7 @@ export default function Navbar() {
             className="text-2xl font-bold tracking-tight text-neutral-900 dark:text-white hover:opacity-70 transition-opacity"
             onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
         >
-            MADDY
+            HIRO
         </Link>
 
         {/* Links */}
